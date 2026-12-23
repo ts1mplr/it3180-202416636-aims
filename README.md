@@ -4,3 +4,4 @@
 
 - Sinh viên: Trần Ngọc Tuấn – MSSV 202416636
 - Chạy chương trình: `python main.py`
+- Yêu cầu: Python >= 3.10
