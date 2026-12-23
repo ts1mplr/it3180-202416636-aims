@@ -5,6 +5,11 @@ Tất cả thay đổi đáng chú ý của dự án AIMS-mini được ghi lạ
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-23
+
+### Fixed
+- `search_by_title()` không còn phân biệt hoa thường (#21).
+
 ## [1.0.0] - 2026-12-23
 
 ### Added
