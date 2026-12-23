@@ -25,3 +25,11 @@ class Cart:
 
     def total_cost(self):
         return sum(item.cost for item in self.items)
+
+    def print_cart(self):
+        print("***********************CART***********************")
+        print("Ordered Items:")
+        for idx, dvd in enumerate(self.items, start=1):
+            print(f"{idx}. {dvd}")
+        print(f"Total cost: {self.total_cost():.2f} $")
+        print("**************************************************")
