@@ -18,6 +18,17 @@ class TestCart(unittest.TestCase):
             self.assertTrue(cart.add_dvd(DigitalVideoDisc(f"DVD {i + 1}", cost=10.0)))
         self.assertFalse(cart.add_dvd(DigitalVideoDisc("DVD 21", cost=10.0)))
 
+    def test_discount_calculation(self):
+        cart = Cart()
+        cart.add_dvd(DigitalVideoDisc("Test DVD", cost=100.0))
+        self.assertAlmostEqual(cart.total_cost_with_discount(20), 80.0, places=2)
+
+    def test_discount_invalid_percent(self):
+        cart = Cart()
+        cart.add_dvd(DigitalVideoDisc("Test DVD", cost=100.0))
+        with self.assertRaises(ValueError):
+            cart.total_cost_with_discount(150)
+
 
 if __name__ == "__main__":
     unittest.main()
