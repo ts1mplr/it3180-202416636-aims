@@ -11,6 +11,11 @@ Tất cả thay đổi đáng chú ý của dự án AIMS-mini được ghi lạ
 - `Cart.sort_by_title()` và `Cart.sort_by_cost()` để sắp xếp giỏ hàng theo tiêu đề hoặc giá.
 - `search_by_category()` trong `aims/search.py` tìm kiếm DVD theo thể loại.
 
+## [1.0.1] - 2026-12-23
+
+### Fixed
+- `search_by_title()` không còn phân biệt hoa thường (#21).
+
 ## [1.0.0] - 2026-12-23
 
 ### Added
